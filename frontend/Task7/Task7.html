@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="shortcut icon" href="Images/logoimg.jpg" type="image/x-icon">
+    <style>
+       input:focus
+       {
+        background-color: rgba(127, 255, 212, 0.685);
+       }
+    </style>
+</head>
+<body style="background-image: url(Images/reg4.jpg);   overflow-x: hidden;  " >
+      <div style="background-color: #0e799c; height: 100px;width: 600px; position: relative; left: -9px; "> <center> <h1 style="position: relative; top: 30px;">Student Registration Form</h1></center></div><br><br>
+    <center style="font-size: 20px;">
+      <div style="background-color: #066382a9; height: 35px;width: 2100px; position: relative; left: -302.5px; top: -61px; "> <center> <h3 style="position: relative; top: 5px; left: -5px;" >Student Information</h3></center></div><br><br>
+           
+            <forms style="position: relative; top: -50px; font-size: 25px; ">
+            <label for="studName" style="position: relative; left: 17px;">Student Name:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="studName" placeholder="&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;First Name" style="width: 125px; height: 20px; position: relative; left: -15px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="text" id="studName" placeholder="&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Last Name" style="width: 125px; height: 20px; position: relative; left: -50px;"><br><br>
+
+            <label for="studId" style="position: relative; left: -28px;">Student Id:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="tel" id="studId" style=" width: 260px; height: 20px; position: relative; right: 20px;"><br><br>
+
+            <label for="DOB" style="position: relative; left:-25px;">Date of birth:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="date" id="DOB" placeholder="Date"  style="width: 260px; height: 20px; position: relative; left: -25px;"> <br><br>
+
+            <label for="name" style="position: relative; left:10px;">Gender:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="gender" style="position:relative; left: -150px;"><span style="position:relative; left: -140px;">Male</span> &nbsp;<input type="radio" name="gender" style="position:relative; left: -120px;"><span style="position:relative; left: -112px;">Female</span> <br><br>  
+
+            <label for="tel" style="position: relative; left: -18px; ;">Mobile no:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="tel" id="tel"   style="width: 260px; height: 20px; position: relative; left: -35px;" ><br><br>
+
+            <label for="mail" style="position: relative; right: 25px;">Email id:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="mail" style="width: 260px; height: 20px; position: relative; left: -28px;"><br><br>
+        
+            <label for="fatherName" style="position: relative; left: 5px;">Father's Name:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="fatherName" style="width: 260px; height: 20px; position: relative; left: -55px;"><br><br>
+
+            <label for="depart" style="position: relative; left: 45px;">Department:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="checkbox" id="depart" style="position: relative; left: -80px;"><pan style="position: relative;left: -75px;">CSE</pan>&nbsp;&nbsp;<input type="checkbox" id="depart" style="position: relative; left: -65px;"><span style="position: relative; left: -60px;">IT</span>&nbsp;&nbsp;<input type="checkbox" id="depart" style="position: relative; left: -45px;"><span style="position: relative; left: -40px;">CIVIL</span>&nbsp;&nbsp;<input type="checkbox" id="depart" style="position: relative; left: -30px;"><span style="position: relative; left: -25px;">ECE </span><br><br>
+
+            <label for="course" style="position: relative;left: -10px;">Course:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <select name="course" id="course" style="width: 260px; position: relative; left: -60px;">
+                <option value="option">---------------select the option-----------------</option>
+                <option value="Python">Python FullStack</option>
+                <option value="Java">Java FullStack</option>
+                <option value="UI/UX">UI/UX Design</option>
+                <option value="mern">Mern Stack</option>
+            </select><br><br>
+
+            <label for="photo" style="position: relative; left: 38px;">Student photo:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="file" id="photo" style="position:relative; left: -115px;"><br><br>
+
+            <label for="city" style="position: relative; left:-20px;">City:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="city" style="width: 260px; position: relative; left: -38px; height: 20px;"><br><br>
+
+            <label for="addr" style="position: relative; left: -38px;">Address:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="addr" style="width: 260px; height: 20px; position: relative; left: -22px;"><br><br>
+
+             <input type="submit" value="Register" style="border-radius: 20px; width: 100px;  font-size: 15px;">
+            
+        </forms>
+        <img src="Images/reg3.jpg"  style="mix-blend-mode: multiply;">
+    </center>
+   <!--https://i.pinimg.com/originals/65/da/22/65da22d0445976bf5c52bba6bb0d3b54.jpg-->
+   <!--https://png.pngtree.com/back_origin_pic/04/48/50/84cd2a9fbc6cbd5522b2f048a56703a8.jpg-->
+
+</body>
+</html>
